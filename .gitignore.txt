@@ -1,0 +1,10 @@
+# Project folder
+data/
+deliverables/
+documents/
+
+# Virtual environments
+.venv/
+
+# VS code
+*.code-workspace
